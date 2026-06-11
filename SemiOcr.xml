@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Example Revision="12.00.0587" Name="SemiOcr" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../.schema/example_restriction.xsd">
+ <Categories>
+  <Category Name="Overview">
+   <Category Name="Advanced">
+    <Category Name="Processing"/>
+   </Category>
+  </Category>
+  <Category Name="Industries">
+   <Category Name="Semiconductor"/>
+  </Category>
+  <Category Name="Applications">
+   <Category Name="Reading"/>
+  </Category>
+  <Category Name="Modules">
+    <Category Name="Buffer"/>
+    <Category Name="Display"/>
+    <Category Name="Graphics"/>
+    <Category Name="Image Processing"/>
+    <Category Name="OCR"/>
+  </Category>
+  <Category Name="What's New">
+   <Category Name="Older"/>
+  </Category>
+ </Categories>
+ <Description>This example performs an automatic background subtraction using morphological operations before reading a string composed of SEMI fonts.
+    </Description>
+ <Languages>
+   <Language Linux="Classic" Windows="Classic">C++</Language>
+ </Languages>
+   <Functions>
+      <Function>MappFree</Function>
+      <Function>MbufAlloc1d</Function>
+      <Function>MbufAlloc2d</Function>
+      <Function>MbufClear</Function>
+      <Function>MbufDiskInquire</Function>
+      <Function>MbufFree</Function>
+      <Function>MbufLoad</Function>
+      <Function>MdispAlloc</Function>
+      <Function>MdispControl</Function>
+      <Function>MdispFree</Function>
+      <Function>MdispSelect</Function>
+      <Function>MgraAllocList</Function>
+      <Function>MgraClear</Function>
+      <Function>MgraFont</Function>
+      <Function>MgraFree</Function>
+      <Function>MgraText</Function>
+      <Function>MimArith</Function>
+      <Function>MimMorphic</Function>
+      <Function>MocrAllocResult</Function>
+      <Function>MocrDraw</Function>
+      <Function>MocrFree</Function>
+      <Function>MocrGetResult</Function>
+      <Function>MocrPreprocess</Function>
+      <Function>MocrReadString</Function>
+      <Function>MocrRestoreFont</Function>
+      <Function>MsysAlloc</Function>
+      <Function>MsysFree</Function>
+   </Functions>
+ <Licenses>
+   <License>Image Analysis</License>
+   <License>Identification</License>
+ </Licenses>
+ <Keywords>
+      <Keyword>Optical character recognition</Keyword>
+      <Keyword>Preprocessing</Keyword>
+      <Keyword>Morphology</Keyword>
+      <Keyword>OCR</Keyword>
+      <Keyword>Image arithmetic</Keyword>
+ </Keywords>
+</Example>
